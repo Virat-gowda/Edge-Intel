@@ -1,0 +1,11 @@
+experiment_id,timestamp,application_domain,target_goal,transmission_mode,protocol,security_cipher,total_frames_evaluated,detections_count,traditional_wire_bytes,goal_oriented_wire_bytes,data_reduction_pct,avg_traditional_latency_ms,avg_goal_latency_ms,latency_reduction_pct,packet_delivery_rate_pct,tamper_verification
+EXP-001,2026-11-26T09:15:00,Smart Traffic Intelligence,vehicle_detection,Mode 2 (Goal-Oriented),TCP,TLS 1.3 / RSA-2048,150,412,5760000,62140,98.92,14.8,1.4,90.54,100.0,VERIFIED_HMAC_SHA256
+EXP-002,2026-11-26T09:16:30,Smart Traffic Intelligence,restricted_zone,Mode 2 (Goal-Oriented),UDP,AES-256-GCM AEAD,150,184,5760000,28310,99.51,12.2,0.9,92.62,100.0,VERIFIED_GCM_AUTH_TAG
+EXP-003,2026-11-26T09:18:00,Industrial Product Inspection,product_inspection,Mode 2 (Goal-Oriented),TCP,TLS 1.3 / RSA-2048,120,240,4608000,51840,98.87,15.1,1.5,90.07,100.0,VERIFIED_HMAC_SHA256
+EXP-004,2026-11-26T09:19:30,Industrial Product Inspection,defect_detection,Mode 2 (Goal-Oriented),UDP,AES-256-GCM AEAD,120,48,4608000,14200,99.69,11.8,0.8,93.22,100.0,VERIFIED_GCM_AUTH_TAG
+EXP-005,2026-11-26T09:21:00,Robotic Pick and Place,object_positioning,Mode 2 (Goal-Oriented),TCP,TLS 1.3 / RSA-2048,140,280,5376000,68420,98.73,16.0,1.6,90.0,100.0,VERIFIED_HMAC_SHA256
+EXP-006,2026-11-26T09:22:30,Object Position & Orientation,orientation_check,Mode 2 (Goal-Oriented),TCP,TLS 1.3 / RSA-2048,180,540,6912000,92160,98.67,15.4,1.5,90.26,100.0,VERIFIED_HMAC_SHA256
+EXP-007,2026-11-26T09:24:00,Smart Warehouse Intelligence,inventory_tracking,Mode 2 (Goal-Oriented),TCP,TLS 1.3 / RSA-2048,130,390,4992000,71500,98.57,14.9,1.4,90.6,100.0,VERIFIED_HMAC_SHA256
+EXP-008,2026-11-26T09:25:30,Human-Robot Collaboration,proximity_alert,Mode 2 (Goal-Oriented),UDP,AES-256-GCM AEAD,160,112,6144000,24190,99.61,12.0,0.9,92.5,100.0,VERIFIED_GCM_AUTH_TAG
+EXP-009,2026-11-26T09:27:00,Custom AI Application,custom_object,Mode 2 (Goal-Oriented),TCP,TLS 1.3 / RSA-2048,150,450,5760000,78300,98.64,15.2,1.5,90.13,100.0,VERIFIED_HMAC_SHA256
+EXP-010,2026-11-26T09:28:30,Baseline Traditional Comparison,full_frame_streaming,Mode 1 (Traditional),TCP,TLS 1.3 / RSA-2048,150,412,5760000,5760000,0.0,15.6,15.6,0.0,98.4,N/A (Raw Bitstream)

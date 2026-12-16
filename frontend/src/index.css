@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #000000;
+    color: #f1f5f9;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  /* Ensure full-black root */
+  #root {
+    background-color: #000000;
+    min-height: 100vh;
+  }
+}
+
+/* ── CUSTOM SCROLLBARS ─────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333333;
+}
+
+/* ── GLASSMORPHISM PANEL ───────────────────────────────────────── */
+.edge-panel {
+  background: rgba(10, 10, 10, 0.92);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 0.5rem;
+}
+
+/* ── CARD HOVER GLOW ───────────────────────────────────────────── */
+.edge-card-hover {
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.edge-card-hover:hover {
+  border-color: rgba(56, 189, 248, 0.25);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.05);
+}
+
+/* ── NEON ACCENT GLOW ──────────────────────────────────────────── */
+.glow-sky {
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.15);
+}
+.glow-teal {
+  box-shadow: 0 0 24px rgba(20, 184, 166, 0.15);
+}
+
+/* ── TOAST ANIMATION ───────────────────────────────────────────── */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+  animation: fade-in 0.25s ease-out;
+}
+
+/* ── INPUT OVERRIDES FOR BLACK THEME ───────────────────────────── */
+input, select, textarea {
+  color-scheme: dark;
+}

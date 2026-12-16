@@ -1,0 +1,11 @@
+.snapshots/
+node_modules/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+edgeintel.db
+edgeintel.db-journal
+test.mp4
+yolov8n.pt
